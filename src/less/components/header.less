@@ -1,0 +1,42 @@
+header{
+  background: @secondary-background-color;
+  color: @secondary-text-color;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+footer{
+  background: @secondary-background-color;
+  color: @secondary-text-color;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1{
+  color: @secondary-text-color;
+}
+
+nav ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a{
+  color: @secondary-text-color;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: @accent-text-color;
+}
